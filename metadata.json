@@ -1,0 +1,6 @@
+{
+  "name": "ChaosLab",
+  "description": "Visual distributed systems simulator for exploring failures, traffic spikes, latency, packet loss, bottlenecks, and cascading failures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
